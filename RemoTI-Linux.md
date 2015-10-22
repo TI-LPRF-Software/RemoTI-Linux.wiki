@@ -23,7 +23,7 @@ You can lock the channel by providing optional argument -l x, where x is a valid
 4. Create a folder for each channel you want to monitor, e.g. /simple/Ch15 as a folder for monitoring Channel 15.
 5. Install [LiveGraph](http://www.live-graph.org/download.html) simply by downloading and unzipping.
 6. Update the [path](https://github.com/TI-LPRF-Software/RemoTI-Linux/blob/master/Projects/tools/LinuxHost/application/common/liveGraph.c#L84) used in the `startCommand`, which currently is `java -jar $TORB/Downloads/LiveGraph.1.14.Application.bin/LiveGraph.1.14.Application.bin.jar`. This should point to the version of LiveGraph you just installed.
-7. Recompile SimpleApp now that you have modified the liveGraph module source.
+7. Recompile [SimpleApp](https://github.com/TI-LPRF-Software/RemoTI-Linux/tree/master/Projects/tools/LinuxHost/application/simple) now that you have modified the liveGraph module source.
 
     `/simple$ make`
 
