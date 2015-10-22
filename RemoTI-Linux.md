@@ -1,1 +1,1 @@
-Please go [here](http://processors.wiki.ti.com/index.php/RF4CE,_simple_linux_target_application) for update wiki!
+Please go [here](http://processors.wiki.ti.com/index.php/RF4CE,_simple_linux_target_application) for updated wiki!
